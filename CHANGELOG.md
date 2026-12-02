@@ -2,7 +2,7 @@
 
 All notable changes to `pipe/response`.
 
-## Unreleased (planned 0.2.0)
+## v0.2.0 — 2026-12-02
 
 ### Breaking
 - Build-then-send lifecycle: `html()` and `json()` no longer send immediately; call `send()` once.
